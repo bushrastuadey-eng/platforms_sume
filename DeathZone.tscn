@@ -1,0 +1,17 @@
+[gd_scene format=3 uid="uid://cy4ukno63bkeg"]
+
+[ext_resource type="Script" uid="uid://dxvq48hy0tcul" path="res://death_zone.gd" id="1_cpr33"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_j53p1"]
+size = Vector2(1167.5, 51)
+
+[node name="Node2D" type="Node2D" unique_id=692324805]
+
+[node name="DeathZone" type="Area2D" parent="." unique_id=1760232951]
+script = ExtResource("1_cpr33")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="DeathZone" unique_id=391938207]
+position = Vector2(585.25, 292)
+shape = SubResource("RectangleShape2D_j53p1")
+
+[connection signal="body_entered" from="DeathZone" to="DeathZone" method="_on_body_entered"]

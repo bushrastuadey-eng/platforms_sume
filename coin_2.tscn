@@ -1,0 +1,19 @@
+[gd_scene format=3 uid="uid://dfs6yyhxj2lrp"]
+
+[ext_resource type="Script" uid="uid://bb75em0bo3mnf" path="res://coin_2.gd" id="1_pg3b4"]
+[ext_resource type="Texture2D" uid="uid://c76gesii4qpdf" path="res://kenney_physics-assets/PNG/Other/coinGold.png" id="2_5o6as"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_kl3r8"]
+radius = 8.602325
+
+[node name="coin2" type="Area2D" unique_id=1472578638]
+script = ExtResource("1_pg3b4")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=112743313]
+position = Vector2(-0.9999995, -0.9999995)
+scale = Vector2(0.43750003, 0.48571432)
+texture = ExtResource("2_5o6as")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=367795924]
+position = Vector2(0, 1)
+shape = SubResource("CircleShape2D_kl3r8")

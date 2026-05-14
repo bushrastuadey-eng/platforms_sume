@@ -1,0 +1,82 @@
+[gd_scene format=3 uid="uid://d0igdrhno4exd"]
+
+[ext_resource type="Texture2D" uid="uid://d4m6wg5lg88fx" path="res://kenney_physics-assets/PNG/Backgrounds/blue_land.png" id="1_5oumf"]
+[ext_resource type="Script" uid="uid://c03djht2552cd" path="res://platform_4.gd" id="1_ybxgx"]
+[ext_resource type="Texture2D" uid="uid://2dr3qq1h52rc" path="res://platformer_assets/big_.png" id="3_w2enb"]
+[ext_resource type="Texture2D" uid="uid://bfs6veylk2qtd" path="res://platformer_assets/big_pressed.png" id="4_g61c8"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_0v4ht"]
+font_size = 45
+font_color = Color(0, 0, 0, 1)
+
+[sub_resource type="LabelSettings" id="LabelSettings_17alo"]
+font_size = 45
+
+[sub_resource type="LabelSettings" id="LabelSettings_ybxgx"]
+font_size = 28
+font_color = Color(0, 0, 0, 1)
+
+[sub_resource type="LabelSettings" id="LabelSettings_w2enb"]
+font_size = 22
+font_color = Color(0, 0, 0, 1)
+
+[node name="platform4" type="Node2D" unique_id=974395070]
+script = ExtResource("1_ybxgx")
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=472402132]
+limit_left = 0
+limit_top = 0
+limit_right = 790
+limit_bottom = 450
+
+[node name="TextureRect" type="TextureRect" parent="." unique_id=967802063]
+offset_left = -30.0
+offset_top = -456.0
+offset_right = 994.0
+offset_bottom = 568.0
+texture = ExtResource("1_5oumf")
+metadata/_edit_lock_ = true
+
+[node name="Label" type="Label" parent="." unique_id=1640730099]
+offset_left = 77.0
+offset_top = 20.0
+offset_right = 610.0
+offset_bottom = 103.0
+theme_override_font_sizes/font_size = 50
+text = "لقد أنهيت اللعبة بنجاح"
+label_settings = SubResource("LabelSettings_0v4ht")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="TextureButton" type="TextureButton" parent="." unique_id=924468207]
+offset_left = 357.0
+offset_top = 131.0
+offset_right = 609.0
+offset_bottom = 247.0
+texture_normal = ExtResource("3_w2enb")
+texture_pressed = ExtResource("4_g61c8")
+
+[node name="Label" type="Label" parent="TextureButton" unique_id=1969097183]
+layout_mode = 0
+offset_left = -9.0
+offset_right = 241.0
+offset_bottom = 129.0
+text = "إعادة اللعب
+"
+label_settings = SubResource("LabelSettings_17alo")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="FinalScoreLabel" type="Label" parent="." unique_id=297349114]
+offset_left = 62.0
+offset_top = 132.0
+offset_right = 323.0
+offset_bottom = 176.0
+label_settings = SubResource("LabelSettings_ybxgx")
+
+[node name="RatingLabel" type="Label" parent="." unique_id=1033788791]
+offset_left = 51.0
+offset_top = 198.0
+offset_right = 353.0
+offset_bottom = 276.0
+label_settings = SubResource("LabelSettings_w2enb")

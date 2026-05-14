@@ -1,0 +1,52 @@
+[gd_scene format=3 uid="uid://dj5khihx4qqrb"]
+
+[ext_resource type="Script" uid="uid://1x7dum1nsbs5" path="res://player_3.gd" id="1_wtyuj"]
+[ext_resource type="Texture2D" uid="uid://cqdj3lgh4jjuf" path="res://platformer_assets/character_0006.png" id="2_bshx2"]
+[ext_resource type="Texture2D" uid="uid://heo8utuexl4a" path="res://platformer_assets/character_0007.png" id="3_4uct4"]
+[ext_resource type="AudioStream" uid="uid://dyp8mqadhnmuw" path="res://sound/jump.mp3" id="4_4uct4"]
+[ext_resource type="AudioStream" uid="uid://bpjhc2m7sbwwl" path="res://sound/losee.mp3" id="5_jfnxq"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_jfnxq"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_bshx2")
+}],
+"loop": true,
+"name": &"del3",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_bshx2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_4uct4")
+}],
+"loop": true,
+"name": &"ran3",
+"speed": 5.0
+}]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_oxg53"]
+radius = 9.0
+
+[node name="player3" type="CharacterBody2D" unique_id=392253127 groups=["player3"]]
+script = ExtResource("1_wtyuj")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1935035599]
+position = Vector2(0.5, 0.9687493)
+scale = Vector2(0.7083334, 0.7526042)
+sprite_frames = SubResource("SpriteFrames_jfnxq")
+animation = &"ran3"
+autoplay = "del3"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=236886791]
+position = Vector2(1, 1)
+shape = SubResource("CircleShape2D_oxg53")
+
+[node name="Jump" type="AudioStreamPlayer" parent="." unique_id=1763580030]
+stream = ExtResource("4_4uct4")
+
+[node name="Lose" type="AudioStreamPlayer" parent="." unique_id=645381727]
+stream = ExtResource("5_jfnxq")

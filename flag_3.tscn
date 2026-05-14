@@ -1,0 +1,20 @@
+[gd_scene format=3 uid="uid://b0yv4r1uyrr6m"]
+
+[ext_resource type="Script" uid="uid://dcgbx12bah1og" path="res://flag_3.gd" id="1_ax4hj"]
+[ext_resource type="Texture2D" uid="uid://ocx4e87cl1pe" path="res://kenney_physics-assets/PNG/Other/flagRed.png" id="2_62nx4"]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_fbdg3"]
+radius = 8.0
+height = 24.0
+
+[node name="flag3" type="Area2D" unique_id=1977764301]
+script = ExtResource("1_ax4hj")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1140297380]
+position = Vector2(2.0000002, 3)
+scale = Vector2(0.22857144, 0.31428573)
+texture = ExtResource("2_62nx4")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=587261438]
+position = Vector2(0, 2)
+shape = SubResource("CapsuleShape2D_fbdg3")
